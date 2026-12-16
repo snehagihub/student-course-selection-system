@@ -7,8 +7,7 @@ A console-based application developed using C++ to manage students, courses, and
 The Student Course Selection and Management System is a C++ project designed to simplify basic student and course management.
 
 It allows users to register students, manage course information, enroll students in courses, track available seats, and save data using file handling.
-
-This project demonstrates the practical implementation of **Object-Oriented Programming concepts, structures, linked lists, dynamic memory allocation, and file handling in C++**.
+ This project demonstrates structures, linked lists, pointers, dynamic memory allocation, and file handling in C++.
 
 ## ✨ Features
 
